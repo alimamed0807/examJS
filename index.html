@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Shop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <a href="#" class="logo">MINI<span>SHOP</span></a>
+        <p>Selected products, easy shopping</p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="shop">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">STORE</span>
+            <h1>Discover our products</h1>
+            <p>Find what you need and add it to your cart.</p>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="search-box">
+            <span>⌕</span>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search products..."
+            />
+          </div>
+
+          <select id="categoryFilter">
+            <option value="All">All categories</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Accessories">Accessories</option>
+          </select>
+        </div>
+
+        <div id="products" class="products"></div>
+      </section>
+
+      <aside class="cart" id="cart">
+        <div class="cart-heading">
+          <div>
+            <span class="eyebrow">YOUR ORDER</span>
+            <h2>Shopping Cart</h2>
+          </div>
+          <span class="cart-icon">🛒</span>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-summary">
+          <p>Subtotal <strong id="subtotal">0.00 AZN</strong></p>
+          <p>Discount <strong id="discountAmount">0.00 AZN</strong></p>
+          <div class="summary-total">
+            <span>Total</span>
+            <strong id="total">0.00 AZN</strong>
+          </div>
+        </div>
+
+        <div class="promo">
+          <label for="promoInput">Promo code</label>
+          <div class="promo-row">
+            <input type="text" id="promoInput" placeholder="Enter promo code" />
+            <button id="applyPromo">Apply</button>
+          </div>
+          <p id="promoMessage"></p>
+        </div>
+
+        <button id="clearCart" class="clear-button">Clear cart</button>
+
+        <form id="orderForm">
+          <h3>Checkout</h3>
+          <input type="text" id="customerName" placeholder="Full name" />
+          <input type="email" id="customerEmail" placeholder="Email address" />
+          <input
+            type="text"
+            id="customerAddress"
+            placeholder="Delivery address"
+          />
+          <button type="submit" class="checkout-button">
+            Place order <span>→</span>
+          </button>
+          <p id="orderMessage"></p>
+        </form>
+      </aside>
+    </main>
+
+    <footer>
+      <p>© 2026 MiniShop. All rights reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+  </body>
+</html>

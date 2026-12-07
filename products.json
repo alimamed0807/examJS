@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "name": "Smartphone",
+        "category": "Electronics",
+        "price": 850,
+        "stock": 10,
+        "image": "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 2,
+        "name": "Laptop",
+        "category": "Electronics",
+        "price": 1600,
+        "stock": 5,
+        "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 3,
+        "name": "Headphones",
+        "category": "Electronics",
+        "price": 120,
+        "stock": 15,
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 4,
+        "name": "Smart Watch",
+        "category": "Electronics",
+        "price": 250,
+        "stock": 8,
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 5,
+        "name": "T-Shirt",
+        "category": "Clothing",
+        "price": 35,
+        "stock": 20,
+        "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 6,
+        "name": "Hoodie",
+        "category": "Clothing",
+        "price": 75,
+        "stock": 12,
+        "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 7,
+        "name": "Jeans",
+        "category": "Clothing",
+        "price": 90,
+        "stock": 9,
+        "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 8,
+        "name": "Jacket",
+        "category": "Clothing",
+        "price": 180,
+        "stock": 6,
+        "image": "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 9,
+        "name": "Backpack",
+        "category": "Accessories",
+        "price": 65,
+        "stock": 14,
+        "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 10,
+        "name": "Sunglasses",
+        "category": "Accessories",
+        "price": 45,
+        "stock": 11,
+        "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 11,
+        "name": "Watch",
+        "category": "Accessories",
+        "price": 110,
+        "stock": 7,
+        "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+        "id": 12,
+        "name": "Wallet",
+        "category": "Accessories",
+        "price": 30,
+        "stock": 18,
+        "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80"
+    }
+]
